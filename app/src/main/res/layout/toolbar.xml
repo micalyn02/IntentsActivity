@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/toolbar"
+    android:background="#009688"
+    android:theme="@style/ThemeOverlay.MaterialComponents.ActionBar"
+    app:title="Second Activity"
+    app:titleTextColor="@color/white"
+    app:titleMarginBottom="8dp"
+    app:titleMarginTop="8dp"
+    app:titleTextAppearance="@style/TextAppearance.AppCompat.Medium"
+    app:navigationIcon="?attr/homeAsUpIndicator">
+
+</androidx.appcompat.widget.Toolbar>
