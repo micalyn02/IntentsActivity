@@ -23,7 +23,7 @@ public class MainActivity extends AppCompatActivity {
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         if (getSupportActionBar() != null) {
-            getSupportActionBar().setTitle("Second Activity"); // set your title here
+            getSupportActionBar().setTitle("Second Activity"); // setting title
             getSupportActionBar().setDisplayHomeAsUpEnabled(false); // remove back arrow
         }
 
